@@ -26,6 +26,16 @@ export const projects: Project[] = [
 		tags: ['React', 'TypeScript', 'Zustand', 'TanStack Query', 'UI/UX'],
 	},
 	{
+		id: 'talentline',
+		name: 'Talentline',
+		domain: 'talentline-lovat.vercel.app',
+		src: 'https://talentline-lovat.vercel.app/',
+		href: 'https://talentline-lovat.vercel.app/',
+		difficulty: 3,
+		blurb: 'A three-sided AI job board: candidates browse match-scored roles, recruiters run their pipeline, admins moderate every listing. Resume parsing falls back to a deterministic parser, and match scoring is pure SQL.',
+		tags: ['Next.js', 'React', 'TypeScript', 'Supabase', 'Clerk', 'Drizzle', 'AI'],
+	},
+	{
 		id: 'hirequill',
 		name: 'HireQuill',
 		domain: 'hirequill.dev',
